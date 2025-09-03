@@ -1,0 +1,319 @@
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-image: linear-gradient(90deg, #4b6cb7 0%, #182848 100%);
+}
+
+.container h2 {
+  font-size: 50px;
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  margin-bottom: 20px;
+}
+
+.head {
+  width: max-content;
+  padding: 14px;
+  margin-bottom: 30px;
+  transition: 400ms ease;
+  font-size: 48px;
+  font-weight: bold;
+  background: linear-gradient(
+    123deg,
+    rgba(155, 42, 142, 1) 0%,
+    rgba(124, 87, 199, 1) 6%,
+    rgba(157, 176, 209, 1) 12%,
+    rgba(165, 230, 131, 1) 18%,
+    rgba(83, 224, 237, 1) 25%,
+    rgba(237, 83, 214, 1) 33%,
+    rgba(237, 98, 83, 1) 41%,
+    rgba(237, 229, 83, 1) 49%,
+    rgba(83, 237, 196, 1) 58%,
+    rgba(204, 237, 83, 1) 66%,
+    rgba(86, 83, 237, 1) 75%,
+    rgba(237, 83, 83, 1) 82%,
+    rgba(188, 83, 237, 1) 89%,
+    rgba(119, 83, 237, 1) 96%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-size: 800% 800%; /* penting biar gradasi bisa bergerak */
+  animation: gradientMove 10s linear infinite;
+  animation-play-state: paused;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 40%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.head:hover {
+  transform: scale(1.2, 1.1);
+  box-shadow: 2px 2px #000000;
+  animation-play-state: running;
+}
+
+.input-box {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  padding: 30px;
+  margin: 100px auto 50px;
+  align-items: center;
+}
+
+.inputTeks {
+  outline: none;
+  border: 1px solid #000000;
+  width: 18rem;
+  padding: 12px;
+  margin: 12px auto;
+  background-color: azure;
+  border-radius: 17px;
+  transition: 400ms;
+  font-family: "oswald", serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 14px;
+}
+
+#inputDes {
+  width: 18rem;
+  padding: 12px;
+  margin: 12px auto;
+  background-color: azure;
+  border-radius: 20px;
+  border: 1px solid #000000;
+  min-height: 300px;
+  transition: 300ms ease;
+  outline: none;
+  font-family: "oswald", serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 14px;
+}
+
+.addBtn {
+  display: block;
+  width: 150px;
+  padding: 8px;
+  background-color: skyblue;
+  color: #000000;
+  border-radius: 15px;
+  border: 1px solid #000000;
+  font-family: "Roboto Slab", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 700ms ease;
+  margin: 5px auto 100px;
+}
+
+.addBtn:hover {
+  transform: scale(0.9, 0.9);
+  box-shadow: 2px 2px 1.5px #000000;
+  border-color: #fff;
+}
+.addBtn:active {
+  transition: none;
+  background-color: aqua;
+  color: hotpink;
+  border: 1px solid hotpink;
+}
+
+.inputTeks:focus {
+  border-color: aqua;
+  transform: scale(1.1, 1.1);
+  box-shadow: 2px 2px 1.5px #000000;
+}
+
+#inputDes:focus {
+  border-color: aqua;
+  transform: scale(1.04, 1.04);
+  box-shadow: 2px 2px 1.5px #000000;
+}
+
+/* Result */
+
+.result-box {
+  width: 85%;
+  margin: 50px auto;
+  display: flex;
+  flex-wrap: wrap;
+  flex-grow: 1;
+  flex-shrink: 1;
+  justify-content: center;
+  gap: 20px;
+}
+
+.result-box img {
+  width: 300px;
+  height: 200px;
+}
+
+.item {
+  position: relative;
+  display: block;
+  width: 17rem;
+  font-family: "Roboto Slab", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  padding: 14px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  transition: 0.5s;
+}
+
+.isi-item {
+  margin-bottom: 6px;
+}
+
+.item:hover {
+  transform: scale(0.95, 0.95);
+  box-shadow: 2px 2px #000000;
+}
+
+.head2 {
+  width: max-content;
+  padding: 14px;
+  margin: auto;
+  margin-bottom: 30px;
+  transition: 400ms ease;
+  font-weight: bold;
+  font-size: 48px;
+  background: linear-gradient(
+    123deg,
+    rgba(155, 42, 142, 1) 0%,
+    rgba(124, 87, 199, 1) 6%,
+    rgba(157, 176, 209, 1) 12%,
+    rgba(165, 230, 131, 1) 18%,
+    rgba(83, 224, 237, 1) 25%,
+    rgba(237, 83, 214, 1) 33%,
+    rgba(237, 98, 83, 1) 41%,
+    rgba(237, 229, 83, 1) 49%,
+    rgba(83, 237, 196, 1) 58%,
+    rgba(204, 237, 83, 1) 66%,
+    rgba(86, 83, 237, 1) 75%,
+    rgba(237, 83, 83, 1) 82%,
+    rgba(188, 83, 237, 1) 89%,
+    rgba(119, 83, 237, 1) 96%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-size: 800% 800%; /* penting biar gradasi bisa bergerak */
+  animation: gradientMove 10s linear infinite;
+  animation-play-state: paused;
+}
+
+.head2:hover {
+  transform: scale(1.2, 1.1);
+  box-shadow: 2px 2px #000000;
+  animation-play-state: running;
+}
+
+.dltBtn {
+  width: 20px;
+  border-radius: 100%;
+  position: absolute;
+  right: 2%;
+  top: 2%;
+  outline: none;
+  border: none;
+  box-shadow: 2px 2px #000000;
+  background-color: salmon;
+  cursor: pointer;
+}
+.dltBtn:active {
+  background-color: #4b6cb7;
+}
+
+/* back button  */
+
+#backBtn {
+  display: flex;
+  align-items: center;
+  width: 150px;
+  padding: 8px;
+  background-color: skyblue;
+  color: #000000;
+  border-radius: 15px;
+  border: 1px solid #000000;
+  cursor: pointer;
+  transition: 700ms ease;
+  position: absolute;
+  left: 3%;
+  top: 2%;
+}
+
+#backBtn span {
+  font-family: "Roboto Slab", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  margin-left: 6px;
+}
+#backBtn:hover {
+  transform: scale(0.85, 0.85);
+  box-shadow: 2px 2px 1.5px #000000;
+  border-color: #fff;
+}
+
+#backBtn:active {
+  transition: none;
+  background-color: aqua;
+  color: hotpink;
+  border: 1px solid hotpink;
+}
+
+.feather {
+  color: #000000;
+  width: 20px;
+  stroke-width: 1;
+  transition: 1s ease;
+}
+
+#backBtn:hover .feather {
+  transform: rotateX(360deg);
+}
+#backBtn:active .feather {
+  transition: none;
+  color: hotpink;
+}
+
+@media (max-width: 540px) {
+  body {
+    background-size: 300%;
+  }
+
+  .inputTeks,
+  #inputDes {
+    width: 90%;
+  }
+}
+
+@media (max-width: 450px) {
+  .container h2 {
+    font-size: 70%;
+  }
+}

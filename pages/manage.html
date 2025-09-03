@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="../style/Mstyle.css" />
+    <title>Manage | Biodata</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="input-box">
+        <div class="head">
+          <h2>Bio-Manager</h2>
+        </div>
+        <input
+          type="text"
+          name="inputTeks"
+          id="inputNama"
+          placeholder="Masukkan Nama"
+          class="inputTeks"
+        />
+        <input
+          type="text"
+          name="inputTeks"
+          id="inputnim"
+          placeholder="Masukkan Nim"
+          class="inputTeks"
+        />
+
+        <textarea
+          name="inputTeks"
+          id="inputDes"
+          placeholder="Masukkan Deskripsi Mahasiswa"
+        ></textarea>
+      </div>
+      <button id="addBtn" class="addBtn">Add</button>
+      <div class="head2">
+        <h2>Biodatas</h2>
+      </div>
+      <div id="resultBox" class="result-box"></div>
+    </div>
+
+    <button id="backBtn">
+      <i data-feather="home"></i> <span>Back to home</span>
+    </button>
+    <script src="../script/script2.js"></script>
+    <script>
+      feather.replace();
+    </script>
+  </body>
+</html>

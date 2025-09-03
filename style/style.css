@@ -1,0 +1,132 @@
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-image: linear-gradient(90deg, #3f2b96 0%, #a8c0ff 100%);
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.header {
+  width: 600px;
+  margin: 100px auto 100px;
+  padding: 50px;
+  transition: 600ms ease;
+}
+
+.header h1 {
+  font-size: 50px;
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.header p {
+  margin-left: 40px;
+  margin-top: 30px;
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.fitur {
+  width: 450px;
+  margin: 100px auto 100px;
+  padding: 50px;
+  transition: 600ms ease;
+}
+
+.fitur h2 {
+  font-size: 50px;
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.fitur p {
+  margin-left: 30px;
+  margin-top: 30px;
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  list-style: none;
+}
+
+.sBtn {
+  display: block;
+  width: 150px;
+  padding: 8px;
+  background-color: skyblue;
+  color: #000000;
+  border-radius: 15px;
+  border: none;
+  font-family: "Roboto Slab", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 700ms ease;
+  margin: 12px auto 300px;
+}
+.sBtn:hover {
+  position: relative;
+  transform: scale(1.2, 1.2);
+  color: greenyellow;
+  background: linear-gradient(90deg, #fc466b 0%, #3f5efb 100%);
+  box-shadow: 2px 2px #000000;
+}
+
+.sBtn::before:hover {
+  content: "";
+  position: absolute;
+  inset: 2px; /* jarak border */
+  border-radius: 10px;
+  background: white; /* isi kotak */
+}
+
+.sBtn:active {
+  background: linear-gradient(90deg, #f8ff00 0%, #3ad59f 100%);
+  color: #000000;
+}
+.sBtn::before:active {
+  content: "";
+  position: absolute;
+  inset: 2px; /* jarak border */
+  border-radius: 10px;
+  background: white; /* isi kotak */
+}
+
+.fitur:hover {
+  box-shadow: 2px 2px #000000;
+  cursor: pointer;
+  transform: scale(1.1, 1.1);
+}
+
+.header:hover {
+  box-shadow: 2px 2px #000000;
+  cursor: pointer;
+  transform: scale(1.1, 1.05);
+}
+
+@media (max-width: 420px) {
+  .header {
+    width: 60%;
+    margin-top: 50px;
+  }
+  .fitur {
+    width: 60%;
+  }
+}
